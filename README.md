@@ -8,7 +8,6 @@ Students and faculty members often face delays and confusion when reporting tech
 * Faculty members and teaching assistants
 * Campus IT support staff
 
-markdown
 ## Proposed Idea
 A simple cloud-based IT Help Desk portal that centralizes technical support across the university campus:
 * **Online Ticket Submission:** Students and staff submit support requests anytime via a unified web form with issue categories.
